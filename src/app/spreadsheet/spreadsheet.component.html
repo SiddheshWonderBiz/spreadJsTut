@@ -1,0 +1,14 @@
+<div>
+  <input id="selectedFile" type="file" accept=".xlsx, .ssjson" />
+  <select id="exportFileType">
+    <option value="xlsx">Excel</option>
+    <option value="ssjson">SSJSON</option>
+  </select>
+  <button id="exportBtn">Export</button>
+ 
+</div>
+
+<gc-spread-sheets
+  [hostStyle]="hostStyle"
+  (workbookInitialized)="initSpread($event)"
+></gc-spread-sheets>

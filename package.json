@@ -17,6 +17,11 @@
     "@angular/platform-browser": "^19.2.0",
     "@angular/platform-browser-dynamic": "^19.2.0",
     "@angular/router": "^19.2.0",
+    "@grapecity/spread-sheets": "^18.2.3",
+    "@grapecity/spread-sheets-angular": "^18.2.3",
+    "@mescius/spread-excelio": "^18.2.3",
+    "@mescius/spread-sheets": "^18.2.3",
+    "@mescius/spread-sheets-angular": "^18.2.3",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
     "zone.js": "~0.15.0"
